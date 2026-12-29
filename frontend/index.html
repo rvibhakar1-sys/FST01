@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GREEN BANK</title>
+
+    <style>
+        /* Reset default browser spacing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4fbf7;
+            color: #2d3748;
+        }
+
+        /* Header */
+        header {
+            background-color: #38a169;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #c6f6d5;
+        }
+
+        /* Home / Hero Section */
+        .home {
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.45),
+                rgba(0, 0, 0, 0.45)
+            ), url("https://images.unsplash.com/photo-1501167786227-4cba60f6d58f");
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            color: white;
+            padding: 110px 20px;
+        }
+
+        .home h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #68d391;
+            color: #1c4532;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #9ae6b4;
+        }
+
+        /* Common Section Style */
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #2f855a;
+            margin-bottom: 25px;
+        }
+
+        /* Cards Container */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 230px;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .card h3 {
+            color: #38a169;
+            margin-bottom: 12px;
+        }
+
+        /* Check Balance Form */
+        form {
+            max-width: 400px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            text-align: left;
+        }
+
+        label {
+            font-weight: bold;
+            color: #2f855a;
+            font-size: 14px;
+        }
+
+        input {
+            padding: 12px;
+            border: 1px solid #cbd5e0;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 12px;
+            background-color: #38a169;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2f855a;
+        }
+
+        /* Contact */
+        #contact p {
+            margin: 8px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #38a169;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design for Mobile */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .home h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🏦 GREEN BANK</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#balance">Check Balance</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <h2 style="color:white";>Your Money, Our Responsibility</h2>
+        <p>Safe, Fast, and Reliable Banking for Everyone</p>
+        <a href="#balance" class="btn">Check Balance</a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About GREEN BANK</h2>
+        <p>
+            GREEN BANK is a trusted digital and personal banking platform.
+            We help customers manage their savings, loans, and balance checks
+            safely and easily.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="container">
+            <div class="card">
+                <h3>💰 Savings Account</h3>
+                <p>High interest rates with zero hidden charges.</p>
+            </div>
+
+            <div class="card">
+                <h3>🏠 Easy Loans</h3>
+                <p>Quick approval for home, education, and personal loans.</p>
+            </div>
+
+            <div class="card">
+                <h3>💳 ATM &amp; Cards</h3>
+                <p>Secure debit and credit cards accepted everywhere.</p>
+            </div>
+
+            <div class="card">
+                <h3>📱 Balance Enquiry</h3>
+                <p>Check your account balance anytime using your PIN.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Check Balance (UI for v1, Logic will be added in v3) -->
+    <section id="balance">
+        <h2>Check Account Balance</h2>
+
+        <form>
+            <label for="accountNumber">Account Number</label>
+            <input type="text" id="accountNumber" placeholder="Enter your Account Number" required>
+
+            <label for="pin">PIN</label>
+            <input type="password" id="pin" placeholder="Enter your 4-digit PIN" maxlength="4" required>
+
+            <button type="submit">Check Balance</button>
+        </form>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 Address: Coimbatore, Tamil Nadu</p>
+        <p>📞 Phone: +91 9876543210</p>
+        <p>✉ Email: support@greenbank.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 GREEN BANK. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
